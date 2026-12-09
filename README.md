@@ -2,6 +2,8 @@
 
 A picture block for Editor.js with required alt text, host-provided upload, extra picture sources and per-picture actions.
 
+![editorjs-picture in Editor.js](screenshot.png)
+
 ## Install
 
 ```
